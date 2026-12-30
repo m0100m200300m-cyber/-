@@ -1,0 +1,6 @@
+{
+  "name": "راوتر كنترول — إدارة الراوتر والشبكة",
+  "description": "لوحة تحكم عربية لإدارة الراوترات المنزلية (WE HG630 V2 وZTE H168N وTP-Link) مع إعدادات الواي فاي وحظر الأجهزة وتحديد السرعة والباقة ومفتش طلبات HTTP وأكواد Kotlin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
